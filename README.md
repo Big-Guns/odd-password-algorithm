@@ -1,6 +1,6 @@
 # odd-password-algorithm
 
-Generates passwords with a deliberately odd, fixed shape:
+Generates passwords with a deliberately fixed shape:
 
 ```
 [AAA1-BBB2-333C-4d-5F5F]
